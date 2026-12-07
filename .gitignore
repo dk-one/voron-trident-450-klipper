@@ -1,0 +1,7 @@
+printer-[0-9]*_[0-9]*.cfg
+.moonraker_database/
+moonraker.asvc
+*.db
+*.log
+*.stdata
+*.csv
