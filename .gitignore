@@ -1,7 +1,36 @@
+# Backups automatiques Klipper (SAVE_CONFIG)
 printer-[0-9]*_[0-9]*.cfg
+
+# Archives et fichiers de sauvegarde (Mainsail, KIAUH, éditeurs)
+*.zip
+*.tar.gz
+*.bkp
+.*.bkp
+*.bak
+*.old
+*~
+*.swp
+*.swo
+
+# Moonraker / bases de données / logs
 .moonraker_database/
 moonraker.asvc
 *.db
+*.db-shm
+*.db-wal
+*.sqlite*
 *.log
+*.log.*
+
+# Données brutes Shake&Tune / Input Shaper (les graphes .png restent suivis)
 *.stdata
 *.csv
+*.tar.zst
+
+# Secrets éventuels (webhooks, tokens, etc.)
+secrets.cfg
+*.env
+
+# Fichiers OS / temporaires
+.DS_Store
+Thumbs.db
